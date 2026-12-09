@@ -32,4 +32,4 @@ El juego no requiere instalación de dependencias pesadas. Solo necesitas un ser
 
 ## 👨‍💻 Autor
 
-*   **DJordanC - Desarrollo y Diseño
+*   DJordanC - Desarrollo y Diseño
