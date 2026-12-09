@@ -25,6 +25,9 @@ El juego no requiere instalación de dependencias pesadas. Solo necesitas un ser
 1. Clona este repositorio:
    ```bash
    git clone https://github.com/DJordanC/ice-cream-cone.git
+   cd ice-cream-cone
+   npx serve .
+   
 
 
 ## 👨‍💻 Autor
