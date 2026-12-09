@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Ice Cream Cone 🍦</title>
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: #ffc7dd; }
+    #game { width: 100vw; height: 100vh; }
+    canvas { display: block; }
+  </style>
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var s = document.createElement('script');
+      if (host.includes('poki'))      s.src = 'https://game-cdn.poki.com/scripts/v2/poki-sdk.js';
+      else if (host.includes('crazygames')) s.src = 'https://sdk.crazygames.com/crazygames-sdk-v3.js';
+      if (s.src) document.head.appendChild(s);
+    })();
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+
+  <script src="src/sdk-adapter.js"></script>
+  <script src="src/config/colors.js"></script>
+  <script src="src/config/levels.js"></script>
+  <script src="src/objects/Customer.js"></script>
+  <script src="src/objects/IceCream.js"></script>
+  <script src="src/scenes/BootScene.js"></script>
+  <script src="src/scenes/PreloadScene.js"></script>
+  <script src="src/scenes/MenuScene.js"></script>
+  <script src="src/scenes/GameScene.js"></script>
+  <script src="src/scenes/ResultScene.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
